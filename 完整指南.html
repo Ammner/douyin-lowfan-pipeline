@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>抖音低粉爆款管道 — 完整指南</title>
+<style>
+  :root { --bg: #0d1117; --fg: #c9d1d9; --accent: #58a6ff; --border: #30363d; --card: #161b22; --green: #3fb950; --orange: #d2991d; }
+  * { margin:0; padding:0; box-sizing:border-box; }
+  body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; background: var(--bg); color: var(--fg); line-height:1.7; padding:2rem; max-width:900px; margin:0 auto; }
+  h1 { color: var(--accent); font-size:2em; margin-bottom:0.3em; }
+  h2 { color: var(--green); margin-top:2.5em; margin-bottom:0.8em; border-bottom:1px solid var(--border); padding-bottom:0.3em; }
+  h3 { color: var(--accent); margin-top:1.5em; }
+  p, li { margin-bottom:0.6em; }
+  ul, ol { padding-left:2em; }
+  code { background: var(--card); padding:2px 6px; border-radius:4px; font-size:0.9em; }
+  pre { background: var(--card); padding:1em; border-radius:8px; overflow-x:auto; border:1px solid var(--border); margin:1em 0; }
+  table { width:100%; border-collapse:collapse; margin:1em 0; }
+  th, td { border:1px solid var(--border); padding:0.5em 0.8em; text-align:left; }
+  th { background: var(--card); color: var(--accent); }
+  .highlight { background: var(--card); border-left:3px solid var(--green); padding:1em; margin:1em 0; border-radius:0 8px 8px 0; }
+  a { color: var(--accent); }
+  footer { margin-top:4em; padding-top:1em; border-top:1px solid var(--border); color: #8b949e; font-size:0.85em; }
+</style>
+</head>
+<body>
+
+<h1>🎯 抖音低粉爆款发现全自动管道</h1>
+<p><strong>搜关键词 → 筛低粉爆款 → 飞书Bitable → AI分析 → 下载素材</strong></p>
+
+<div class="highlight">
+<strong>v1.0.0</strong> · 虹森 · Apache-2.0 · 已验证 2 品类 28 条入库
+</div>
+
+<h2>这个工具做什么</h2>
+<p>自动发现抖音上<strong>粉丝少但内容爆</strong>的视频。你告诉它品类关键词，它帮你搜索、筛选、分析、入库。</p>
+<p><strong>为什么是低粉爆款？</strong>100万粉账号10万赞 = 粉丝基数效应。3000粉账号3万赞 = 真正爆款（互动率1000%+）。低粉高互动 = 内容本身有传播力，对中小号可复制性强。</p>
+
+<h2>三步快速上手</h2>
+
+<h3>第一步：告诉 AI 你要什么</h3>
+<blockquote>"帮我找抖音上「睡姿纠正」品类的低粉爆款"</blockquote>
+
+<h3>第二步：AI 自动执行</h3>
+<pre>关键词搜索 → 低粉筛选 → 写入飞书表格 → AI 分析 → 素材下载</pre>
+
+<h3>第三步：打开飞书查收</h3>
+<p>分析结果自动写入飞书多维表格「爆款视频库」，含：</p>
+<ul>
+  <li>标题、作者、粉丝数、互动数据</li>
+  <li>AI分析的视频结构、脚本话术、音乐音效、黄金开头</li>
+  <li>产品植入建议和商业洞察</li>
+  <li>封面图预览 + 音频直链下载</li>
+</ul>
+
+<h2>已验证案例</h2>
+
+<table>
+<tr><th>品类</th><th>入库数</th><th>最强公式</th><th>互动率天花板</th></tr>
+<tr><td>儿童助眠</td><td>20 条</td><td>虫儿飞三层叠加</td><td>228x</td></tr>
+<tr><td>睡姿/头型</td><td>8 条</td><td>萌娃IP展示</td><td>196x</td></tr>
+</table>
+
+<h3>虫儿飞三层叠加（5★ 可复制）</h3>
+<pre>虫儿飞纯音乐 + 长嘘声（持续嘶嘶声）+ 流水声白噪音</pre>
+<p>被 4+ 低粉账号独立验证，粉丝 3K-15K 均获赞 2万-12万。音量配比约 5:3:2。</p>
+
+<h3>萌娃IP展示（互动率 196x）</h3>
+<p>145 粉获 4894 赞，776 粉获 7.4 万赞。睡圆头 = 最大商业机会（搜索量 64.2 亿次）。</p>
+
+<h2>包内容</h2>
+<table>
+<tr><th>文件</th><th>说明</th></tr>
+<tr><td>SKILL.md</td><td>完整 SOP + 架构图 + 筛选公式</td></tr>
+<tr><td>上手指南.md</td><td>5 分钟入门</td></tr>
+<tr><td>setup.command / setup.ps1</td><td>Mac / Windows 一键安装</td></tr>
+<tr><td>scripts/douyin_lowfan_pipeline.py</td><td>Python 管道脚本</td></tr>
+<tr><td>references/</td><td>7 份深度参考文档</td></tr>
+</table>
+
+<h2>依赖</h2>
+<ul>
+  <li>Apify 账号（免费 10 次/月）</li>
+  <li>飞书多维表格（Base token 配置）</li>
+  <li>Python 3.11+</li>
+  <li>lark-cli（已认证 bot）</li>
+</ul>
+
+<h2>常见问题</h2>
+
+<h3>Q: 视频/音频链接会过期吗？</h3>
+<p>会。音频 3-7 天，视频 2-6 小时。搜索完立即下载。</p>
+
+<h3>Q: 为什么不用大V数据？</h3>
+<p>大V高赞 = 粉丝基数效应。低粉高赞 = 内容本身好，对你可复制。</p>
+
+<h3>Q: 怎样开始自己的第一个品类？</h3>
+<p>在 AI agent 对话中直接说："帮我找抖音上「品类词」的低粉爆款"，AI 会自动执行全流程。</p>
+
+<footer>
+  <p>抖音低粉爆款管道 v1.0.0 · Created by 虹森 · Licensed under Apache-2.0</p>
+</footer>
+
+</body>
+</html>
